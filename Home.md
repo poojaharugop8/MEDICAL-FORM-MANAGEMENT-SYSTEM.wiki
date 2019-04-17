@@ -4,7 +4,7 @@ ABSTRACT :-
 
 INTRODUCTION :-
 
-	Hospital are the essential part of our life’s, providing best medical facilities to people suffering from various ailments, which may be due to change in climatic conditions increased work load, emotional trauma, stress etc. It is necessary for the hospitals to keep track of the day-to-day activities and record of its patients. 
+Hospital are the essential part of our life’s, providing best medical facilities to people suffering from various ailments, which may be due to change in climatic conditions increased work load, emotional trauma, stress etc. It is necessary for the hospitals to keep track of the day-to-day activities and record of its patients. 
 
 But keeping the track of all the activities and their records on paper is very cumbersome and error prone. It also is very inefficient and a time consuming process. Observing the continuous increase in population and number of people visiting the hospital. Recording and maintaining all these record is highly unreliable, inefficient and error prone. It is also not economically and technically feasible to maintain these records on paper. 
 
