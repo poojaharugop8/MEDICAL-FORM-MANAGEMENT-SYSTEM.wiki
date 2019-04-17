@@ -12,9 +12,9 @@ Thus keeping the working of the manual system as the basis of our project, we ha
 
 
 
-PROBLEM STATEMENT WITH FUCTIONALITIES :-
+PROBLEM STATEMENT WITH FUNCTIONALITIES :-
 
-	Implement a Medical form application using C making use of structure with following functionalities:
+Implement a Medical form application using C making use of structure with following functionalities:
 
 •	Add Application Form 
 •	List Application Form
@@ -33,7 +33,7 @@ The project “Medical form management system” is aimed to develop to maintain
 
 CONCLUSION :-
 
-	Since we are entering details of the patients electronically in the “Medical Form Management System”, data will be secured in files. Using this application we can retrieve patient’s history with a single click. Thus processing information will be faster. It guarantees accurate maintenance of Patient details. It easily reduces the book keeping task and thus reduces the human effort and increases accuracy speed.
+Since we are entering details of the patients electronically in the “Medical Form Management System”, data will be secured in files. Using this application we can retrieve patient’s history with a single click. Thus processing information will be faster. It guarantees accurate maintenance of Patient details. It easily reduces the book keeping task and thus reduces the human effort and increases accuracy speed.
 
 
 REFERENCES :-
